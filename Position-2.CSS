@@ -1,0 +1,91 @@
+ header h3{
+              text-align: left;
+              position:sticky;
+              color: white;
+              background-color:black;
+              height: 36px;
+              margin-top: 2%;
+              padding: 14px;
+              display:block;
+
+
+     }
+
+     header nav{
+        text-align: end;
+        position:absolute;
+        top: 5%;
+        padding: 15px;
+        margin-left: 1300px;
+        color: #d27575;
+        background-color:black;
+        display:block;
+        justify-content: space-evenly;
+        cursor: pointer;
+
+
+     }
+
+     .Hero{
+        text-align: center;
+        padding: 6px ;
+        font-family:cursive;
+        background-color: #d27575;
+        position:static;
+        font-size: medium;
+        top: 77px;
+        
+     }
+
+     .Feature{
+        text-align: left;
+        position:relative;
+        padding: 3px;
+        margin-top: 180px;
+        font-family: 'Courier New', Courier, monospace;
+        font-size: larger;
+        font-style:Bold;
+        color:blue;
+     }
+
+     button{
+        margin-left: 1200px;
+        border: 19px solid orange;
+        border-radius: 10px;
+        outline: 12px solid orange;
+        cursor: pointer;
+        margin-top: 100px;
+        
+        
+     }
+
+     .Contact{
+              text-align: left;
+              color: rgb(8, 240, 217);
+              margin-top: 50px;
+              cursor: progress;
+     }
+
+     footer{
+        color: chocolate;
+        font-style: oblique;
+     }
+
+     a:hover{
+        color: yellowgreen;
+     }
+
+     a:not(:hover){
+        color: rgb(242, 115, 223);
+     }
+     a:active{
+        color: rgb(255, 0, 0);
+     }
+    button:hover{
+        color: #b71a1a;
+        background-color: cadetblue;
+    }
+
+   .Hero:hover{
+          color: chartreuse;
+    }
