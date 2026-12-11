@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+    font-family: Robot, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREurdJUXrp2lnnak2OXJ5kmB5JVXM1OkvIpdlmdHF4gQ&s=10);
+    
+}
+
+
+a {
+    text-decoration:none;
+    color: inherit;
+}
+
+
+.navbar {
+    position:fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: #333;
+    padding: 10px 0;
+    z-index: 1000;
+    cursor: pointer;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar ul li {
+    margin: 0 20px;
+}
+
+.navbar ul li a {
+    color: white;
+    font-size: 18px;
+}
+
+/* Hero Section */
+#hero {
+    background-image: url('hero-image.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+#hero h1,p{
+    color:rgb(13, 13, 68);
+}
+
+.cta-button {
+    background-color: #36ff33;
+    padding: 5px 20px;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+/* Product Features Section */
+#features {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 20px;
+    background-color: #f4f4f4;
+    box-shadow: 2px 3px brown;
+    color: darkgoldenrod;
+}
+   
+
+.feature-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 30%;
+    text-align: center;
+    box-shadow: 3px 5px brown;
+    
+    
+}
+
+
+/* Testimonials Section */
+#testimonials {
+    background-color: #f68686;
+    padding: 40px 20px;
+    text-align: center;
+    color: yellow;
+}
+
+.testimonial {
+    margin: 20px 0;
+    padding: 20px;
+    background-color: rgb(245, 241, 241);
+    border-radius: 5px;
+    box-shadow: 6px  5px yellowgreen;
+    
+}
+
+/* Footer Section */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    #features {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .feature-card {
+        width: 80%;
+        margin-bottom: 20px;
+    }
+}
+ .navbar a:hover{
+    color: orange;
+ }
+
+ .navbar a:not(:hover){
+    color: green;
+ }
+
+ footer{
+     font-family:poppins,sans-serif;
+     
+ }
+
+ .cta-button:hover{
+    color: brown;
+ }
