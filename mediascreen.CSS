@@ -1,0 +1,87 @@
+ *{
+            font-family: cursive;
+            font-size: large;
+            font-style: normal;
+            font-weight: 100px;
+            color: brown;
+            background-color:antiquewhite;
+            padding: 3px;
+            
+        }
+      
+        /* Mobile device screen sizing. */
+
+        header{
+            text-align: center;
+            text-decoration:underline;
+            margin-top: 10px;
+            @media (min-width: 480px){
+                padding: 10px; 
+                font-size: 14px;
+            }
+            
+        }
+       
+        /* Tablet screen sizing. */
+
+        #heroic p{
+             @media (min-width:768px) {
+                padding: 10px;
+                max-width: 1200px;
+                margin: 0px auto;
+                font-size: medium;
+             }
+        }
+
+        /* Laptop/Desktop screen sizing. */
+
+        .feature{
+            @media (min-width:1024) {
+                
+                .header{
+                    font-size: 20px;
+                }
+                .footer{
+                    font-size: 18px;
+                }
+            }
+        }
+        *:not(:hover){
+            background-color: cadetblue;
+            color: aliceblue;
+            background-size: cover;
+            background-repeat: repeat;
+        
+        }
+
+        /* Media Orientation for Landscape or portrait. */
+        
+        @media (orientation: landscape) {
+            .header{
+                font-size: large;
+            }
+            .footer{
+                font-size: large;
+            }
+            #heroic{
+                font-size: 30px;
+            }
+            .feature{
+                font-size: 30px;
+            }
+        }
+        @media (orientation: portrait) {
+            .header{
+                font-size: medium;
+            }
+            .footer{
+                font-size: medium;
+            }
+            #heroic{
+                font-size: 10px;
+            }
+            .feature{
+                font-size: 10px;
+            }
+
+        }
