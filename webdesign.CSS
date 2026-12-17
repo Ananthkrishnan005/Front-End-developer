@@ -1,0 +1,66 @@
+.container{
+            width: 100%;
+            color: rgb(249, 228, 1);
+            background-color:lightsalmon ;
+            display:inline-block;
+            
+            
+            
+        }
+        .column1{
+            width: 50%;
+            height: fit-content;
+            text-align:center;
+            margin-left: 23%;
+            text-transform: capitalize;
+            text-decoration: underline;
+            display: block;
+        }
+        .column2{
+            width: 50%;
+        }
+        .column3{
+            width: 50%;
+        }
+
+        .img{
+            height: auto;
+            max-width: 100%;
+        }
+
+        @media (max-width:768px){
+            .container{
+                padding: 20px;
+                font-size: 16px;
+                
+            }
+        }
+       
+
+        /* It will be used only for mobile devices. pls try for good result. */
+        
+        /* *{
+            font-size: 14px;
+            padding: 10px;
+        } */
+/*        
+      @media(max-width:768px){
+        .container{
+            display: block;
+        }
+        .column3{
+            display: none;
+        }
+      } */
+
+       @media (min-reolution:192dpi){
+           .img
+           {
+            image-resolution: 192dpi;
+           }
+        }
+        *:hover{
+            background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTtFlLJ2gILK4e0MNBR7LvkMb1DQ4pj7YwMeuFvZpADU-T1RsyAKIsToaa&s=10);
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
