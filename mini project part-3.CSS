@@ -1,0 +1,205 @@
+.logo{
+              height: 180px;
+              width: 80px;
+              position: absolute;
+              display: flex;
+              padding: 5px;
+        }
+
+        nav{
+            padding: 5px;
+            margin-top: 1px;
+            text-align:center;
+            margin-left: 1300px;
+            display:flex;
+            position: sticky;
+            justify-content: space-evenly;
+    
+
+        }
+        nav a{
+            text-decoration: none;
+            color: aqua;
+            justify-content: center;
+            cursor: pointer;
+           
+        }
+        ul li{
+            list-style: none;
+
+        }
+
+       .cta-btn1{
+        text-align: center;
+        position:relative;
+        display: flex;
+        margin-left: 1360px;
+        margin-top: 0px;
+        top: 0%;
+        border: 5px solid brown;
+        border-radius: 30px;
+        color: blue;
+        font-size: 30px;
+
+       }
+
+       .cta-btn1:hover{
+        background-color: chartreuse;
+
+       }
+        header{
+            padding: 3px;
+            margin-top: 5px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: darkgrey;
+            color: aliceblue;
+        }
+        .hero{
+           
+            h1{
+                text-align:center;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                font-size: 60px;
+                font-weight: 300px;
+                margin: 1px;
+                top: 5px;
+                position: absolute;
+                margin-left: 500px;
+                top: 50px;
+                
+
+            }
+        }
+
+        .hero p{
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            font-size: 30px;
+            font-weight: 200px;
+            padding: 10px;
+            margin-top: 10px;
+
+        }
+
+        .cta-btn2{
+        text-align: center;
+        position:relative;
+        display: flex;
+        margin-left: 660px;
+        margin-top: 0px;
+        top: 0%;
+        border: 5px solid brown;
+        border-radius: 30px;
+        color: rgb(255, 102, 0);
+        font-size: 30px; 
+        }
+        .cta-btn2:hover{
+            background-color: burlywood;
+        }
+
+        .Features{
+            padding: 5px;
+            margin-top: 100px;
+            
+            
+        }
+        .Features h2{
+                font-size: 50px;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                margin-left: 10px;
+                text-decoration: underline;
+                    
+        }
+        .Features div{
+            text-align: center;
+            border: 5px solid green;
+            border-radius: 21px;
+            box-sizing: border-box;
+            box-shadow: 10px;
+            font-family: 'Times New Roman', Times, serif;
+            font-size:20px;
+            text-indent: 10px;
+            word-spacing: 3px;
+            
+        }
+
+        .Testimonial{
+            padding: 2px;
+            margin-top: 50px;
+
+        }
+        .Testimonial h3{
+            margin-left: 12px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 50px;
+            text-decoration: underline;
+        }
+
+        .Testimonial p{
+            font-family: cursive;
+            font-size: 18px;
+        }
+        .Testimonial cite{
+            font-size: 20px;
+        }
+       .Contact{
+        padding: 3px;
+        margin-top: 50px;
+
+       }
+       .Contact p{
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        font-size: 20px;
+       }
+       
+       .social-links{
+             margin-left: 1300px;
+             font-size: larger;
+             cursor: pointer;
+       }
+       .copyrigths{
+        font-size: larger;
+       }
+       .img{
+        margin-left: 500px;
+        margin-top: 5%;
+
+       }
+
+       @media (max-width: 767px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .testimonials {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    .features {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .testimonials {
+        flex-direction: row;
+    }
+}
+
+@media (min-width: 1025px) {
+    .features {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .testimonials {
+        flex-direction: row;
+    }
+}
